@@ -26,3 +26,10 @@ plt.xlabel('Факультатив')
 plt.ylabel('Студенты, чел')
 plt.savefig('charts/courses.png')
 
+travel_minutes = np.array([
+    8, 10, 12, 12, 14, 15, 15, 16, 17, 18,
+    18, 19, 20, 20, 21, 22, 23, 24, 25, 26,
+    28, 30, 32, 35, 37, 40, 42, 45, 48, 52,
+])
+
+plt.figure()
